@@ -1,0 +1,28 @@
+# IEEEProfMatchBK Wiki
+This wiki provides information about the IEEE ProfMatch Project's Backend system.
+
+## The framework and environment used :
+* The project uses a python as the primary backend language and environment. It uses the django framework as the main backend framework.
+* The project uses MongoDB as a non-relational(Document) Data store
+
+## Modules
+This is the list of the currently present modules in the backend
+1. The Auth Module
+  *  Allows User registration
+  *  Allows User login
+  *  Allows password reset
+  *  Allows Deletion of account
+
+2. The Student profile and details Module
+  * Contains the student basic profile
+  * Contains the student details forming his "Resume"
+
+3. The professor profile and details Module
+  * Contains the professor basic profile
+  * Contains the requirements criteria for the professor
+
+
+## Database structures
+* The primary database used is MongoDB
+* The Auth Module primarily uses the django's inbuilt User model. The documentation to the model can be found here : https://docs.djangoproject.com/en/2.0/ref/contrib/auth/
+* The profile sections of student and professor uses this schema. Link : https://docs.google.com/document/d/10lKublsvd2gbv2S7khIb0yo3TPEKeO3ekOHpthwn7M0/edit?usp=sharing
