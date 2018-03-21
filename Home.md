@@ -23,6 +23,35 @@ This is the list of the currently present modules in the backend
 
 
 ## Database structures
-* The primary database used is MongoDB
+* The primary database used is MySQL(SQLite for testing)
 * The Auth Module primarily uses the django's inbuilt User model. The documentation to the model can be found here : https://docs.djangoproject.com/en/2.0/ref/contrib/auth/
 * The profile sections of student and professor uses this schema. Link : https://docs.google.com/document/d/10lKublsvd2gbv2S7khIb0yo3TPEKeO3ekOHpthwn7M0/edit?usp=sharing
+
+## Services and APIs
+
+### Services
+* registration
+* login
+* studentBasic
+* studentDetailed
+* profBasic
+* profDetailed
+
+### API Endpoints
+* registration
+    * /AuthReg/register/student
+    * /AuthReg/register/prof
+* login
+    * /Auth/login
+* studentBasic
+    * /studentBasic/listCreate
+    * /studentBasic/crud/<username>
+* studentDetailed
+    * /sstudentDetailed/listCreate
+    * /studentDetailed/crud/<username>
+* profBasic
+    * /profBasic/listCreate
+    * /profBasic/crud/<username>
+* profDetailed
+    * /profDetailed/listCreate
+    * /profDetailed/crud/<username>
