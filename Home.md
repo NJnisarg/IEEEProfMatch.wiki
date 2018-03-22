@@ -44,16 +44,16 @@ This is the list of the currently present modules in the backend
     * /Auth/login/
 * studentBasic
     * /studentBasic/listCreate/
-    * /studentBasic/crud/<username>/
+    * /studentBasic/crud/{username}/
 * studentDetailed
     * /studentDetailed/listCreate/
-    * /studentDetailed/crud/<username>/
+    * /studentDetailed/crud/{username}/
 * profBasic
     * /profBasic/listCreate/
-    * /profBasic/crud/<username>/
+    * /profBasic/crud/{username}/
 * profDetailed
     * /profDetailed/listCreate/
-    * /profDetailed/crud/<username>/
+    * /profDetailed/crud/{username}/
 
 ### API Documentation
 *
