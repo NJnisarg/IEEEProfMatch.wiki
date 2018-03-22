@@ -38,22 +38,22 @@ This is the list of the currently present modules in the backend
 
 ### API Endpoints
 * registration
-    * /AuthReg/register/student
-    * /AuthReg/register/prof
+    * /AuthReg/register/student/
+    * /AuthReg/register/prof/
 * login
-    * /Auth/login
+    * /Auth/login/
 * studentBasic
-    * /studentBasic/listCreate
-    * /studentBasic/crud/<username>
+    * /studentBasic/listCreate/
+    * /studentBasic/crud/<username>/
 * studentDetailed
-    * /sstudentDetailed/listCreate
-    * /studentDetailed/crud/<username>
+    * /studentDetailed/listCreate/
+    * /studentDetailed/crud/<username>/
 * profBasic
-    * /profBasic/listCreate
-    * /profBasic/crud/<username>
+    * /profBasic/listCreate/
+    * /profBasic/crud/<username>/
 * profDetailed
-    * /profDetailed/listCreate
-    * /profDetailed/crud/<username>
+    * /profDetailed/listCreate/
+    * /profDetailed/crud/<username>/
 
 ### API Documentation
 *
