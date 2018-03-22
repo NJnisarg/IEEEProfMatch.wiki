@@ -56,4 +56,4 @@ This is the list of the currently present modules in the backend
     * /profDetailed/crud/{username}/
 
 ### API Documentation
-*
+*  The link to docs is : https://docs.google.com/document/d/1kXibFvo9-eD9C8Mg2mUrqlxHBz_uNynpie_7juKoHaA/edit?usp=sharing
