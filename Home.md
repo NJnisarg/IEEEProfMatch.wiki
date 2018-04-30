@@ -19,13 +19,6 @@ This is the list of the currently present modules in the backend
   * Contains the professor basic profile
   * Contains the requirements criteria for the professor
 
-
-## Database structures
-* The primary database used is MySQL (SQLite for testing)
-* The Auth Module primarily uses the django's inbuilt _User_ model. The documentation to the model can be found here : https://docs.djangoproject.com/en/2.0/ref/contrib/auth/
-* The Auth Module uses the _Group_ Model for grouping professor and students. The Group model has a ManyToMany Relationship with the User Model.
-* The profile sections of student and professor uses this schema. Link : https://docs.google.com/document/d/10lKublsvd2gbv2S7khIb0yo3TPEKeO3ekOHpthwn7M0/edit?usp=sharing
-
 ## Services and APIs
 
 ### Services
@@ -59,3 +52,9 @@ This is the list of the currently present modules in the backend
 
 ### API Documentation
 *  The link to docs is : https://docs.google.com/document/d/1kXibFvo9-eD9C8Mg2mUrqlxHBz_uNynpie_7juKoHaA/edit?usp=sharing
+
+## Database structures
+* The primary database used is MySQL (SQLite for testing)
+* The Auth Module primarily uses the django's inbuilt _User_ model. The documentation to the model can be found here : https://docs.djangoproject.com/en/2.0/ref/contrib/auth/
+* The Auth Module uses the _Group_ Model for grouping professor and students. The Group model has a ManyToMany Relationship with the User Model.
+* The profile sections of student and professor uses this schema. Link : https://docs.google.com/document/d/10lKublsvd2gbv2S7khIb0yo3TPEKeO3ekOHpthwn7M0/edit?usp=sharing
